@@ -3,7 +3,7 @@
 One-day RAW price moves no split explains. `looks like a missed split` = the ratio is a usual split ratio, so Yahoo probably missed an event.
 To fix one, add to data/manual_adjustments.json: `{"TICKER": [{"ex_date": "YYYY-MM-DD", "factor": 0.5, "description": "missed 2:1 split"}]}`
 
-Jumps: 526, of which look like missed splits: 388
+Jumps: 529, of which look like missed splits: 391
 
 | ticker | company | date | prev | close | ratio | nearest | note |
 |---|---|---|---|---|---|---|---|
@@ -146,6 +146,7 @@ Jumps: 526, of which look like missed splits: 388
 | WT | WisdomTree, Inc. Common Stock | 2004-11-19 | 1.5 | 0.75 | 0.5 | 0.5 | looks like a missed split/bonus |
 | MUX | McEwen Inc. Common Stock | 2005-08-01 | 0.3728 | 0.7744 | 2.0773 | 2.0 | looks like a missed split/bonus |
 | UVE | UNIVERSAL INSURANCE HOLDINGS INC Common Stock | 2005-11-15 | 0.05 | 0.15 | 3.0 | 3.0 | looks like a missed split/bonus |
+| NG | NovaGold Corp Voting Common Stock | 2007-11-26 | 18.3002 | 8.5714 | 0.4684 | 0.4667 | looks like a missed split/bonus |
 | VYX | NCR Voyix Corporation Common Stock | 2007-10-01 | 49.8 | 23.93 | 0.4805 | 0.4737 | looks like a missed split/bonus |
 | AGM | Federal Agricultural Mortgage Corporation Common Stock | 2008-09-22 | 18.12 | 7.4 | 0.4084 | 0.4118 | looks like a missed split/bonus |
 | AGM-A | Federal Agricultural Mortgage Corporation Common Stock | 2008-09-22 | 10.71 | 5.01 | 0.4678 | 0.4667 | looks like a missed split/bonus |
@@ -168,6 +169,7 @@ Jumps: 526, of which look like missed splits: 388
 | LAR | Lithium Argentina AG Common Shares | 2008-12-23 | 0.09 | 0.18 | 2.0 | 2.0 | looks like a missed split/bonus |
 | MO | Altria Group, Inc. | 2008-03-31 | 73.83 | 22.2 | 0.3007 | 0.3 | looks like a missed split/bonus |
 | MXE | Mexico Equity and Income Fund, Inc. (The) Common Stock | 2008-12-23 | 13.15 | 6.38 | 0.4852 | 0.4737 | looks like a missed split/bonus |
+| NG | NovaGold Corp Voting Common Stock | 2008-11-24 | 1.5371 | 0.5244 | 0.3412 | 0.3333 | looks like a missed split/bonus |
 | NX | Quanex Building Products Corporation Common Stock | 2008-04-24 | 54.17 | 16.37 | 0.3022 | 0.3 | looks like a missed split/bonus |
 | OGC | OceanaGold Corporation Common Shares | 2008-10-03 | 0.56 | 0.3 | 0.5357 | 0.5333 | looks like a missed split/bonus |
 | OGG | Osisko Gold Group Inc. Common Shares | 2008-10-28 | 0.158 | 0.055 | 0.3481 | 0.3571 | looks like a missed split/bonus |
@@ -184,7 +186,7 @@ Jumps: 526, of which look like missed splits: 388
 | LYG | Lloyds Banking Group Plc American Depositary Shares | 2009-01-20 | 6.0547 | 2.5488 | 0.421 | 0.4167 | looks like a missed split/bonus |
 | MOD | Modexus Solutions, Inc. Common Stock | 2009-02-11 | 1.77 | 0.93 | 0.5254 | 0.5263 | looks like a missed split/bonus |
 | NNI | Nelnet, Inc. Common Stock | 2009-02-26 | 10.74 | 4.91 | 0.4572 | 0.4545 | looks like a missed split/bonus |
-| NVGS | Navigator Holdings Ltd. Ordinary Shares (Marshall Islands) | 2009-03-05 | 37.25 | 12.0 | 0.3221 | 0.3333 | looks like a missed split/bonus |
+| NVGS | Navigator Gas plc Ordinary Shares | 2009-03-05 | 37.25 | 12.0 | 0.3221 | 0.3333 | looks like a missed split/bonus |
 | NWG | NatWest Group plc American Depositary Shares, (each representing two (2) Ordinary Shares) | 2009-01-20 | 10.85 | 3.33 | 0.3069 | 0.3077 | looks like a missed split/bonus |
 | OGC | OceanaGold Corporation Common Shares | 2009-01-09 | 0.11 | 0.21 | 1.9091 | 2.0 | looks like a missed split/bonus |
 | OVV | Ovintiv Inc. (DE) | 2009-12-09 | 51.09 | 28.09 | 0.5498 | 0.5455 | looks like a missed split/bonus |
@@ -205,5 +207,3 @@ Jumps: 526, of which look like missed splits: 388
 | LAR | Lithium Argentina AG Common Shares | 2013-09-16 | 0.44 | 0.2 | 0.4545 | 0.4545 | looks like a missed split/bonus |
 | LEU | Centrus Energy Corp. Class A Common Stock | 2013-07-22 | 6.05 | 11.98 | 1.9802 | 2.0 | looks like a missed split/bonus |
 | LEU | Centrus Energy Corp. Class A Common Stock | 2013-12-16 | 8.81 | 3.51 | 0.3984 | 0.4 | looks like a missed split/bonus |
-| NVGS | Navigator Holdings Ltd. Ordinary Shares (Marshall Islands) | 2013-11-21 | 60.0 | 20.0 | 0.3333 | 0.3333 | looks like a missed split/bonus |
-| OGG | Osisko Gold Group Inc. Common Shares | 2013-11-12 | 0.024 | 0.01 | 0.4167 | 0.4167 | looks like a missed split/bonus |
